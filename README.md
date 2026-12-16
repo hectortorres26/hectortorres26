@@ -8,6 +8,35 @@ Enfocado en **Ciencia de Datos**, **Machine Learning** y **Business Intelligence
 
 ---
 
+## Proyectos por tipo
+
+[Power BI y DAX](#power-bi-y-dax) · [Análisis de datos](#análisis-de-datos) · [Machine Learning y monitoreo](#machine-learning-y-monitoreo) · [Aplicaciones de escritorio](#aplicaciones-de-escritorio) · [Prácticas de GitHub](#prácticas-de-github)
+
+### Power BI y DAX
+
+- **[Abandono de clientes | Databel](https://github.com/hectortorres26/databel-churn-power-bi)** — Dashboard de abandono de clientes, con medidas DAX y validación independiente en Python.
+- **[Prácticas de Power BI y DAX](https://github.com/hectortorres26/power-bi-practicas-analisis-datos)** — Siete ejercicios con dashboards, Power Query, modelado y controles de calidad.
+
+### Análisis de datos
+
+- **[Abandono bancario](https://github.com/hectortorres26/analisis-abandono-bancario)** — Análisis de 10.000 clientes con Python. La tasa de abandono fue del **20,37 %**; el estudio compara segmentos e incluye intervalos de confianza.
+
+### Machine Learning y monitoreo
+
+- **[Clasificación de géneros musicales](https://github.com/hectortorres26/clasificacion-generos-musicales)** — Clasificación de Rock y Hip-Hop con scikit-learn y validación estratificada. **F1 macro de 0,786** en prueba.
+- **[Valoración de jugadores en FIFA 22](https://github.com/hectortorres26/fifa22-analisis-jugadores)** — Regresión con gradient boosting para estimar valores dentro del videojuego. **R² de 0,975** y **MAE de 152.336 EUR** en prueba.
+- **[Monitoreo de un modelo de fraude financiero](https://github.com/hectortorres26/financial-fraud-model-monitoring)** — Caso educativo con Python y NannyML: estimación del rendimiento, detección de deriva y diagnóstico de alertas.
+
+### Aplicaciones de escritorio
+
+- **[Custodia](https://github.com/hectortorres26/Custodia)** — Prototipo de gestor de contraseñas para Windows con bóveda local que funciona sin conexión. Desarrollado con Python y Tkinter; sin auditoría independiente.
+
+### Prácticas de GitHub
+
+- **[Introducción a GitHub](https://github.com/hectortorres26/intro-github)** — Repositorio de práctica de GitHub Skills sobre ramas, commits y pull requests.
+
+---
+
 ## 🛠️ Stack Tecnológico
 
 ### Ciencia de Datos & Machine Learning
@@ -25,24 +54,6 @@ Enfocado en **Ciencia de Datos**, **Machine Learning** y **Business Intelligence
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 🚀 Proyectos Destacados
-
-### 🤖 Machine Learning & Monitoreo
-| Proyecto | Descripción | Tecnologías |
-| :--- | :--- | :--- |
-| **[Clasificación de Géneros Musicales](https://github.com/hectortorres26/clasificacion-generos-musicales)** | Clasificación de Rock y Hip-Hop con pipelines sin fuga de datos y validación estratificada (**F1 macro: 0.786**). | Python, `scikit-learn`, `pandas`, Jupyter |
-| **[Análisis y Predicción FIFA 22](https://github.com/hectortorres26/fifa22-analisis-jugadores)** | Estimación de valoraciones de jugadores con Gradient Boosting (**R²: 0.975**, MAE: 152,336 EUR). | Python, `scikit-learn`, `pandas`, `NumPy` |
-| **[Monitoreo de Fraude Financiero](https://github.com/hectortorres26/financial-fraud-model-monitoring)** | Monitoreo de modelos en producción: estimación de rendimiento (CBPE), deriva de datos y diagnóstico. | Python, `NannyML`, `pandas`, Jupyter |
-
-### 📊 Análisis de Datos & Power BI
-| Proyecto | Descripción | Tecnologías |
-| :--- | :--- | :--- |
-| **[Abandono de Clientes — Databel](https://github.com/hectortorres26/databel-churn-power-bi)** | Análisis de *churn* en Power BI con modelado DAX y validación independiente en Python. | Power BI, DAX, Excel, Python |
-| **[Análisis de Abandono Bancario](https://github.com/hectortorres26/analisis-abandono-bancario)** | Estudio sobre 10,000 clientes (tasa de abandono del **20.37 %**), segmentación e intervalos de confianza. | Python, `pandas`, `NumPy`, `Matplotlib` |
-| **[Prácticas de Power BI y DAX](https://github.com/hectortorres26/power-bi-practicas-analisis-datos)** | Siete ejercicios prácticos de análisis de datos: dashboards, Power Query, modelado y controles de calidad. | Power BI, Power Query, DAX, Excel |
 
 ---
 
